@@ -3,3 +3,6 @@
 let &t_SI = "\e[2 q"
 let &t_SR = "\e[2 q"
 let &t_EI = "\e[2 q"
+
+" Mouse belongs to Windows Terminal: right-click pastes, native select/scroll.
+set mouse=
