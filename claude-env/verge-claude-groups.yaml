@@ -1,0 +1,17 @@
+# Profile Enhancement Groups Template for Clash Verge
+#
+# 用法：Clash Verge Rev → 订阅页 → 新建 → Groups(分组)增强配置 → 把本文件内容整体粘贴进去
+# 然后回到主配置，在"编辑"里把 groups 下拉选成这个新建的配置。
+#
+# 注意：下面的节点名必须和目标机器订阅里的节点名逐字一致，否则 mihomo 配置校验会失败。
+
+prepend:
+  # Claude 专用分组：固定美国A01，不受 🔰 选择节点 影响
+  - name: Claude
+    type: select
+    proxies:
+      - "🇺🇲 美国A01 | IEPL | x1.5"
+
+append: []
+
+delete: []

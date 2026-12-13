@@ -1,0 +1,14 @@
+# 用法：Clash Verge Rev → 订阅页 → 新建 → Rules(规则)增强配置 → 把本文件内容整体粘贴进去
+# 然后回到主配置，在"编辑"里把 rules 下拉选成这个新建的配置。
+#
+# prepend 的规则排在订阅自带规则之前，所以优先级最高。
+# 原订阅里也有 DOMAIN-SUFFIX,claude.ai,🔰 选择节点 这类规则，被这里遮蔽，无害。
+
+prepend:
+  - 'DOMAIN-SUFFIX,claude.ai,Claude'
+  - 'DOMAIN-SUFFIX,claudeusercontent.com,Claude'
+  - 'DOMAIN-SUFFIX,anthropic.com,Claude'
+
+append: []
+
+delete: []
